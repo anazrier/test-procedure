@@ -11,7 +11,7 @@ int main() {
 
     int PilihMenu, PilihBangun;
     char ulang;
-    float v1, v2, v3, hasilLuas;
+    float v1, v2, v3, hasilLuas, hasilVolume;
     double s, p, l, a, b, t, r, d1, d2;
     double hasilhitung = 0;
 
@@ -85,18 +85,42 @@ int main() {
             case 2 :
                 system("cls");
                 MenuVolume();
-                cout << "Pilih Bangun Ruang (1-8) : ";
+                cout << "Pilih Bangun Ruang (1-4) : ";
                 cin >> PilihBangun;
 
                     switch(PilihBangun){
                         case 1 :
-                            //
+                            system("cls");
+                            cout << "Masukkan sisi: ";
+                            cin >> v1;
+                            VolKubus(v1);
+                            break;
                         case 2 :
-                            //
+                            system("cls");
+                            cout << "Masukkan panjang: ";
+                            cin >> v1;
+                            cout << "Masukkan lebar: ";
+                            cin >> v2;
+                            cout << "Masukkan tinggi: ";
+                            cin >> v3;
+                            VolBalok(v1, v2, v3);
+                            break;
                         case 3 :
-                            //
+                            system("cls");
+                            cout << "Masukkan jari-jari: ";
+                            cin >> v1;
+                            cout << "Masukkan tinggi: ";
+                            cin >> v2;
+                            HitungVolTabung(&v1, &v2, &hasilVolume);
+                            cout << ">> Volume Tabung: " << hasilVolume << endl;
+                            break;
                         case 4 :
-                            //
+                            system("cls");
+                            cout << "Masukkan jari-jari: ";
+                            cin >> v1;
+                            HitungVolBola(&v1, &hasilVolume);
+                            cout << ">> Volume Bola: " << hasilVolume << endl;
+                            break;
                         default :
                             cout << "Pilihan Tidak Tersedia!" << endl;
                     } break;

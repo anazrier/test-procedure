@@ -58,13 +58,12 @@ void MenuLuas() {
 
 void MenuVolume() {
     cout << "-------- PILIHAN BANGUN RUANG --------" << endl;
-    //TENTUIN MANA YANG MASUKAN SAMA MASUKAN KELUARAN
+    cout << endl;
+    cout << "--- Parameter Input ---" << endl;
     cout << "1. Kubus" << endl;
     cout << "2. Balok" << endl;
+    cout << endl;
+    cout << "--- Parameter Input dan Output ---" << endl;
     cout << "3. Tabung" << endl;
     cout << "4. Bola" << endl;
-    cout << "5. Prisma Segitiga" << endl;
-    cout << "6. Limas Segitiga" << endl;
-    cout << "7. Limas Segiempat" << endl;
-    cout << "8. Kerucut" << endl;
 }
