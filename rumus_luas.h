@@ -1,8 +1,6 @@
 #ifndef RUMUS_H
 #define RUMUS_H
 
-void TampilkanMenu();
-
 void HitungPersegi(float s);
 void HitungPersegiPanjang(float p, float l);
 void HitungSegitiga(float a, float t);
