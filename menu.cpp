@@ -8,19 +8,20 @@ void intro() {
     system("cls");
     
     cout << endl;
-    cout << "\t==============================================" << endl;
-    cout << "\t|                                            |" << endl;
-    cout << "\t|          PROGRAM GEOMETRI PROSEDURE        |" << endl;
-    cout << "\t|           TUGAS KELOMPOK ALGORITMA         |" << endl;
-    cout << "\t|                                            |" << endl;
-    cout << "\t==============================================" << endl;
-    cout << "\t|  ANGGOTA KELOMPOK:                         |" << endl;
-    cout << "\t|                                            |" << endl;
-    cout << "\t|  1. Anazri Eryani                          |" << endl;
-    cout << "\t|  2. Sendy Ramadhan                         |" << endl;
-    cout << "\t|  3. Zaqiah Khurul A'in Ramadhani           |" << endl;
-    cout << "\t|                                            |" << endl;
-    cout << "\t==============================================" << endl;
+    cout << "\t==========================================================" << endl;
+    cout << "\t|                                                        |" << endl;
+    cout << "\t|               PROGRAM GEOMETRI PROSEDURE               |" << endl;
+    cout << "\t|                TUGAS KELOMPOK ALGORITMA                |" << endl;
+    cout << "\t|                                                        |" << endl;
+    cout << "\t==========================================================" << endl;
+    cout << "\t|                    ANGGOTA KELOMPOK:                   |" << endl;
+    cout << "\t|                                                        |" << endl;
+    cout << "\t|  1. Zaqiah Khurul A'in Ramadhani  (125111000)          |" << endl;
+    cout << "\t|  2. Sendy Ramadhan                (125111000)          |" << endl;
+    cout << "\t|  3. Anazri Eriyani                (125111043)          |" << endl;
+    cout << "\t|                                                        |" << endl;
+    cout << "\t==========================================================" << endl;
+    cout << endl;
     
     cout << "\n\t Tekan tombol [ENTER] untuk memulai...";
     
