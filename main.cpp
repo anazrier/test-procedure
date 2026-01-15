@@ -12,7 +12,7 @@ int main() {
     int PilihMenu, PilihBangun;
     char ulang;
     float v1, v2, v3, hasilLuas, hasilVolume;
-    double s, p, l, a, b, t, r, d1, d2;
+    // double s, p, l, a, b, t, r, d1, d2;
     double hasilhitung = 0;
 
     do {
